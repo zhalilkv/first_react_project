@@ -1,0 +1,18 @@
+.footer {
+  padding: 12px 100px 82px 100px;
+}
+
+.footer > .footer-logo {
+  position: relative;
+  left: 815px;
+}
+
+.span-1 {
+  color: #1f1f1f;
+}
+
+.footer > .span-2 {
+  position: relative;
+  left: 600px;
+  color: #1f1f1f;
+}

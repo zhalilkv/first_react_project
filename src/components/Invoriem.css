@@ -1,0 +1,26 @@
+.third-box {
+  padding: 50px 0 100px 100px;
+}
+
+.third-box h2 {
+  font-size: 80px;
+}
+
+.third-box p {
+  font-size: 28px;
+  margin-bottom: 48px;
+  padding-top: 30px;
+}
+
+.image {
+  width: 1300px;
+  height: 867px;
+}
+
+.logo {
+  width: 120px;
+  height: 120px;
+  position: absolute;
+  left: 700px;
+  top: 2720px;
+}
